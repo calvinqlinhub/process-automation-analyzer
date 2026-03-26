@@ -1,30 +1,49 @@
 # 🚀 Process Automation Analyzer
 
-Herramienta para detectar qué procesos de una empresa deberían automatizarse.
+Herramienta web para detectar qué procesos de una empresa deberían automatizarse.
 
-## 🎯 Qué hace
+👉 Demo en vivo:  
+https://process-automation-analyzer-hdtzgr7fdvc2wgjdux2teu.streamlit.app/
 
-- Analiza tareas manuales
-- Calcula tiempo perdido
-- Estima coste económico
-- Prioriza automatización
+---
 
-## 🧠 Ejemplo
+# 🇪🇸 Español
 
-Introduce tareas como:
+## 🎯 ¿Qué hace?
 
-- Enviar emails manuales
-- Actualizar Excel
-- Copiar datos entre sistemas
+Esta herramienta analiza tareas diarias y permite:
 
-Y obtendrás:
+- Calcular el tiempo perdido  
+- Estimar el coste económico  
+- Detectar qué tareas son automatizables  
+- Priorizar qué procesos automatizar primero  
 
-- tiempo perdido por día
-- coste estimado
-- nivel de prioridad
-- recomendación de automatización
+---
 
-## ▶️ Cómo usarlo
+## ⚙️ ¿Cómo funciona?
+
+1. Añades tareas  
+2. Indicas cuántas veces se realizan  
+3. Defines el tiempo por tarea  
+4. Ejecutas el análisis  
+
+El sistema calcula automáticamente:
+
+- tiempo perdido  
+- coste estimado  
+- nivel de prioridad  
+- si es automatizable  
+
+---
+
+## 🛠️ Tecnologías
+
+- Python  
+- Streamlit  
+
+---
+
+## ▶️ Ejecutar en local
 
 ```bash
 pip install -r requirements.txt
